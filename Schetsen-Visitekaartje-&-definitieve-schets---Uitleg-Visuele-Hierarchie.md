@@ -25,5 +25,7 @@ Schetsen Visitekaartje:
 
 ![SchetsVisueleHierarchie(Deel2)](https://user-images.githubusercontent.com/112861180/188846393-2e563f21-5450-47c7-bbbb-719235f1317c.jpeg)
 9. Re. bovenin groot Partial profielfoto. Li. bovenin de wie ben ik info. Daaronder een blokje met groot naam. Daaronder 3x icoontje met belangrijke detail info. Daaronder in het zelfde blokje, kleine social icoontjes.
+------------------------------------------------------------------------------------------------
+![DefinitieveSchetsVisitekaartjeVisualHierarchy](https://user-images.githubusercontent.com/112861180/188897687-93e106ca-5ba3-4ff8-9011-ff7d774193e7.jpeg)
 
 
