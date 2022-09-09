@@ -1,7 +1,7 @@
-Deze opdracht is done als:
+_Deze opdracht is done als:_
 
-Je schetsen staan in de wiki van je visistekaartje repository, per schets is beschreven hoe de visuele hierarchie is toegepast
-Je definitieve schets staat in de wiki van je visistekaartje repository met uitleg hoe de visuele hierarchie is toegepast
+✔_Je schetsen staan in de wiki van je visistekaartje repository, per schets is beschreven hoe de visuele hierarchie is toegepast_
+✔_Je definitieve schets staat in de wiki van je visistekaartje repository met uitleg hoe de visuele hierarchie is toegepast_
 
 -----------------------------------------------------------------------------
 
