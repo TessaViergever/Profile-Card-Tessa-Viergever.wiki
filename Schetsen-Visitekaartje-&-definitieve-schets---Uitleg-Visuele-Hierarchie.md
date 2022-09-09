@@ -27,6 +27,9 @@ Achtergrondinfo: socials (evt. QR?)
 ![SchetsVisueleHierarchie(Deel2)](https://user-images.githubusercontent.com/112861180/188846393-2e563f21-5450-47c7-bbbb-719235f1317c.jpeg)
 9. Re. bovenin groot Partial profielfoto. Li. bovenin de wie ben ik info. Daaronder een blokje met groot naam. Daaronder 3x icoontje met belangrijke detail info. Daaronder in het zelfde blokje, kleine social icoontjes.
 ------------------------------------------------------------------------------------------------
+
+2. Hieronder de definitieve schets van mijn visitekaartje.
+
 ![DefinitieveSchetsVisitekaartjeVisualHierarchy](https://user-images.githubusercontent.com/112861180/188897687-93e106ca-5ba3-4ff8-9011-ff7d774193e7.jpeg)
 
-
+Ik heb gekozen om de profielfoto bovenin te plaatsen, met een achtergrondfoto om de pf te highlighten. Daaronder in grote opvallende letters de naam. De "wie ben ik" info onder de naam. En daaronder in 3 losse blokjes de detail info (die open kunnen klappen, dan zie je de inhoud, nu alleen icoontjes). Helemaal onderin in het klein de socials.
